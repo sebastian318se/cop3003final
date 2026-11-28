@@ -187,15 +187,13 @@ void Tracker::loadFromFile(const std::string &fileName)
 
         ShiftData loadedShift(hours, wage, tips, sales, tipOutType, date);
         loadedTracker.addShift(loadedShift);
-
-        if (loadFile.bad()) {
-            throw::std::runtime_error("Failed reading shift file!");
-        }
-
-        //swap current shifts after successful file load
-        shifts.swap(loadedTracker.shifts);
     }
 
+    if (loadFile.bad()) {
+        throw std::runtime_error("Failed reading shift file!");
+    }
+
+    shifts.swap(loadedTracker.shifts);
 }
 
 void Tracker::addShift(double hours, double hourlyWage, double tips,
