@@ -33,3 +33,7 @@ cmake --build build
 Run the application:
 
 ./build/cop3003final
+
+### AI Disclosure
+
+We used AI during development to help debug some of the more complicated parts of the code and to better understand how to work with Qt 6 Widgets. We also used it to understand and troubleshoot issues as they came up throughout the project.
